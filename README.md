@@ -1,11 +1,13 @@
 
 ### Hi! 
 
-I'm **Keerthana**, a CSE student from India. I like to build stuff. 
+I'm **Keerthana**, a CSE student from India. 
 
-Between occasional hackathons and side quests, I'm learning to master **JavaScript, TypeScript, React, Node.js, Next.js, Express, MongoDB**, and **Machine Learning**.
+I build full-stack web applications with **JavaScript, React, Node.js, Express, and MongoDB**—including REST APIs with JWT authentication and automated testing. Currently leveling up in **TypeScript, Next.js, and Machine Learning**.
 
-Outside of my terminal, you'll almost always find me listening to music across every genre and language, occasionally sketching, or getting absorbed in great stories (only fiction btw, mostly anti-hero stuff ;) )—and a huge Spider-Man fan, if that counts!
+Between hackathons and side quests, I enjoy creating practical tools like **Grid** (a flexible calendar and habit tracker with an AI rescheduling assistant) and finding useful ways to bring ML into them.
+
+Outside of my terminal, you'll almost always find me listening to music across every genre and language, occasionally sketching, or getting absorbed in great stories (only fiction btw)—and a huge Spider-Man fan, if that counts!
 
 **Let's connect!**
 
