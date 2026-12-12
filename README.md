@@ -1,7 +1,7 @@
 
 ### Hi! 
 
-I'm **Keerthana**, a CSE student from India who likes turning everyday problems into practical little tools.
+I'm **Keerthana**, a CSE student from India. I like to build stuff. 
 
 Between occasional hackathons and side quests, I'm learning to master **JavaScript, TypeScript, React, Node.js, Next.js, Express, MongoDB**, and **Machine Learning** from the ground up.
 
