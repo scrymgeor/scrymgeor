@@ -3,7 +3,7 @@
 
 I'm **Keerthana**, a CSE student from India. 
 
-I build full-stack web applications with **JavaScript, React, Node.js, Express, and MongoDB**—including REST APIs with JWT authentication and automated testing. Currently leveling up in **TypeScript, Next.js, and Machine Learning**.
+I build full-stack web applications with **JavaScript, React, Node.js, Express, and MongoDB**; including REST APIs with JWT authentication and automated testing. Currently leveling up in **TypeScript, Next.js, and Machine Learning**.
 
 Between hackathons and side quests, I enjoy creating practical tools like **Grid** (a flexible calendar and habit tracker with an AI rescheduling assistant) and finding useful ways to bring ML into them.
 
