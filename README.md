@@ -1,5 +1,5 @@
 
-### Hello World! 
+### Hi! 
 
 I'm **Keerthana**, a CSE student from India who likes turning everyday problems into practical little tools.
 
