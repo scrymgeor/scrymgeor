@@ -7,7 +7,7 @@ I build full-stack web applications with **JavaScript, React, Node.js, Express, 
 
 Between hackathons and side quests, I enjoy creating practical tools like **Grid** (a flexible calendar and habit tracker with an AI rescheduling assistant) and finding useful ways to bring ML into them.
 
-Outside of my terminal, you'll almost always find me listening to music across every genre and language, occasionally sketching, or getting absorbed in great stories (only fiction btw)—and a huge Spider-Man fan, if that counts!
+Outside of my terminal, you'll almost always find me listening to music across every genre and language, occasionally sketching, catching up on my watchlist, and I'm a huge Spider-Man fan, if that counts!
 
 **Let's connect!**
 
